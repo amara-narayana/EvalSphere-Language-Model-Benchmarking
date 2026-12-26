@@ -1,19 +1,38 @@
-# Object files
-*.o
-*.so
-
-# Debug files
-*.dbg
-*.pdb
-
+# See https://aka.ms/dotnet-gitignore
 # User-specific files
 .user/
 *.user
 *.suo
+*.targets
+
+# User-specific files (JetBrains Rider)
+.idea/
+*.swm
+
+# Binary / compiled
+/bin/
+/obj/
+
+# Visual Studio
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.filters
+*.vcxproj.user
+
+# OpenAPI Generator / Swagger
+*.yaml
+*.yml
 
 # NuGet
 *.nuget/
 
-# Bin/Debug
-/bin/
-/obj/
+# Docker
+.dockerignore
+
+# Environment variables
+.env
+
+# Application Insights
+ApplicationInsights.config
