@@ -1,0 +1,19 @@
+# Object files
+*.o
+*.so
+
+# Debug files
+*.dbg
+*.pdb
+
+# User-specific files
+.user/
+*.user
+*.suo
+
+# NuGet
+*.nuget/
+
+# Bin/Debug
+/bin/
+/obj/
